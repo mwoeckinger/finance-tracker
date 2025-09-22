@@ -1,0 +1,84 @@
+/* Grundlayout */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #0042b3;
+  color: #c9d1d9;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  flex-shrink: 0;
+}
+
+/* Benutzerverwaltung */
+.user-item.selected {
+  background-color: #3d4453 !important;
+  color: white;
+}
+
+.user-item:hover {
+  cursor: pointer;
+  background-color: #0d6efd33;
+}
+
+.user-row.selected {
+  background-color: #1281ff !important;
+}
+
+/* Formulare */
+label {
+  margin-bottom: 0.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.footer {
+  margin-top: 30px;
+}
+
+.footer-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navigation */
+.navbar-brand {
+  font-weight: bold;
+}
+
+/* Profilbild Hover-Effekt */
+.profile-image-wrapper:hover .profile-image {
+  filter: brightness(0.6);
+  transition: filter 0.2s ease;
+}
+
+.icon-overlay {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.profile-image-wrapper:hover .icon-overlay {
+  opacity: 1;
+}
+
+/* Header / Page */
+.page-header {
+  margin-bottom: 1.5rem;
+}
+body {
+  background-color: #0d1117;
+}
